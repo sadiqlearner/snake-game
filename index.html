@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Gaming</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <h1>🐍 SNAKE</h1>
+            <p>Classic Arcade Game</p>
+        </header>
+
+
+        <section class="score-board">
+
+            <div class="score-card">
+                <span>Score</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="score-card">
+                <span>High Score</span>
+                <strong id="highScore">0</strong>
+            </div>
+
+        </section>
+
+
+        <section class="game-wrapper">
+
+            <canvas
+                id="gameCanvas"
+                width="500"
+                height="500">
+            </canvas>
+
+
+            <div
+                id="gameOverlay"
+                class="game-overlay">
+
+                <div class="overlay-content">
+
+                    <h2 id="overlayTitle">
+                        SNAKE
+                    </h2>
+
+                    <p id="overlayMessage">
+                        Eat the food and grow your snake!
+                    </p>
+
+                    <button id="startBtn">
+                        START GAME
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="game-controls">
+
+            <div class="control-row">
+
+                <label for="difficulty">
+                    Difficulty
+                </label>
+
+                <select id="difficulty">
+
+                    <option value="easy">
+                        Easy
+                    </option>
+
+                    <option
+                        value="medium"
+                        selected>
+                        Medium
+                    </option>
+
+                    <option value="hard">
+                        Hard
+                    </option>
+
+                </select>
+
+
+                <button id="pauseBtn">
+                    Pause
+                </button>
+
+                <button id="restartBtn">
+                    Restart
+                </button>
+
+                <button id="muteBtn">
+                    🔊
+                </button>
+
+            </div>
+
+
+            <div class="mobile-controls">
+
+                <button
+                    class="direction-btn"
+                    data-direction="up">
+                    ▲
+                </button>
+
+
+                <div class="direction-row">
+
+                    <button
+                        class="direction-btn"
+                        data-direction="left">
+                        ◀
+                    </button>
+
+                    <button
+                        class="direction-btn"
+                        data-direction="down">
+                        ▼
+                    </button>
+
+                    <button
+                        class="direction-btn"
+                        data-direction="right">
+                        ▶
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <p class="keyboard-help">
+                Use Arrow Keys or W A S D to move
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
